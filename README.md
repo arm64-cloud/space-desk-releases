@@ -1,22 +1,30 @@
 # Space Desk for macOS
 
-面向 Apple Silicon Mac 的测试版下载，要求 macOS 14 或更高版本。此仓库仅存放发布说明、安装包和签名更新清单。
+[**Download Space Desk for Mac · Build 69 (.dmg)**](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.0-69/SpaceDesk-0.1.0-69-macOS-arm64.dmg)  
+Apple silicon · macOS 14 or later · [Verify the download](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.0-69/SpaceDesk-0.1.0-69-macOS-arm64.dmg.sha256) · [All releases](https://github.com/arm64-cloud/space-desk-releases/releases)
 
-**测试版使用 Apple Development 签名，尚未经过 Apple 公证。** macOS 可能阻止从浏览器下载的应用首次打开。请保持系统安全设置开启。
+> **Test builds** use an Apple Development certificate and have not been notarized by Apple. macOS may block the first launch after a browser download. See [Apple’s guidance on opening downloaded apps](https://support.apple.com/102445).
 
-## 选择安装包
+## Install Space Desk
 
-从 [最新版本](https://github.com/arm64-cloud/space-desk-releases/releases/latest) 的 Assets 下载对应 ZIP，解压后将应用移至可写的应用程序目录。请在同一台 Mac 上只运行一种被控服务。
+1. Open the downloaded **DMG** in Finder.
+2. Drag **Space Desk** onto the **Applications** folder in the installer window.
+3. Wait for the copy to finish, eject the disk image, then open **Space Desk** from Applications.
 
-| 文件 | 适用场景 |
-| --- | --- |
-| `SpaceDesk-…-macOS-arm64.zip` | 个人版 `Space Desk.app`，可发起远控和接受协助 |
-| `sda-…-macOS-arm64.zip` | 企业部署版 `sda.app`，需要独立配置和组织接入 |
-| `SHA256SUMS` | 校验下载的文件 |
-| `appcast.xml` 和 `sda-appcast.xml` | 两款应用各自的 Sparkle 更新清单，由应用自动读取 |
+Space Desk can connect to another Mac or receive remote assistance. If you enable incoming connections, follow the in-app prompts for Screen Recording and Accessibility.
 
-## 测试更新
+## Test automatic updates
 
-首次测试请在[发布历史](https://github.com/arm64-cloud/space-desk-releases/releases)中选择 Build 68。打开后保持网络连接，应用会检查更新，在远控会话结束后安装新版并重新启动。个人版需保持主控运行，可在应用菜单中「检查更新…」。企业版可使用菜单栏的 sda 菜单。两款应用都可关闭「空闲时自动安装更新」。
+[Download Build 68 (.dmg)](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.0-68/SpaceDesk-0.1.0-68-macOS-arm64.dmg) to test the update to [Build 69](https://github.com/arm64-cloud/space-desk-releases/releases/tag/macos-0.1.0-69). Install Build 68 using the steps above and leave the main app running with an internet connection. Sparkle checks for updates, verifies the download, and restarts the app when remote sessions have ended. You can also check for updates from the Space Desk menu.
 
-切换版本前，请在菜单栏选择「完全退出 Space Desk」或「退出 sda」。个人版开启被控时，完全退出需要本机身份验证。⌘Q 仅退出个人版主控。
+Before switching installations, choose **Fully Quit Space Desk** (完全退出 Space Desk) from the menu bar. If incoming connections are enabled, macOS will ask you to authenticate. Pressing ⌘Q quits only the controller.
+
+## Enterprise deployments
+
+[Download the standalone sda agent · Build 69 (.zip)](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.0-69/sda-0.1.0-69-macOS-arm64.zip). Extract `sda.app` and use the configuration provided by your organization. Run only one receiving service per Mac login. The standalone agent has its own update menu and signing key.
+
+## Release files
+
+Use the **DMG** for a manual Space Desk installation. The SpaceDesk ZIP and the two XML feeds are used by Sparkle. Each DMG has a matching `.sha256` file. The ZIP checksums are in `SHA256SUMS`.
+
+This repository contains downloads and release information only.
