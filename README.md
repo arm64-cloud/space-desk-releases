@@ -1,6 +1,6 @@
 # Space Desk for Mac
 
-[**Download Space Desk 0.1.14 for Mac (.dmg)**](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.14/SpaceDesk-0.1.14-macOS-arm64.dmg)
+[**Download Space Desk 0.1.15 for Mac (.dmg)**](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.15/SpaceDesk-0.1.15-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
