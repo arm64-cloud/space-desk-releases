@@ -1,10 +1,10 @@
 # Space Desk for Mac
 
-[**Download Space Desk 0.1.19 for Mac (.dmg)**](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.19/SpaceDesk-0.1.19-macOS-arm64.dmg)
+[**Download Space Desk 0.1.20 for Mac (.dmg)**](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.20/SpaceDesk-0.1.20-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Update both Macs to 0.1.19 to use the new video and sound features.** Macs running 0.1.15 or earlier need to be updated before they can connect. Arrange another way to access unattended Macs before updating.
+**Update both Macs to 0.1.20 to use QUIC direct connections.** Macs running 0.1.15 or earlier need to be updated before they can connect. Arrange another way to access unattended Macs before updating.
 
 > Apple has not notarized this version. macOS may block the disk image or the app from opening.
 
