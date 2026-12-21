@@ -1,10 +1,10 @@
 # Space Desk for Mac
 
-[**Download Space Desk 0.1.17 for Mac (.dmg)**](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.17/SpaceDesk-0.1.17-macOS-arm64.dmg)
+[**Download Space Desk 0.1.18 for Mac (.dmg)**](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.18/SpaceDesk-0.1.18-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Update both Macs for the new QUIC heartbeat channel.** Version 0.1.17 can still connect to 0.1.16 using a single stream. Versions 0.1.15 and earlier cannot connect to 0.1.17. Arrange an independent way to update unattended Macs first.
+**Update both Macs to 0.1.18 for the latest video recovery improvements.** Macs running 0.1.15 or earlier need to be updated before they can connect. Arrange another way to access unattended Macs before updating.
 
 > Apple has not notarized this version. macOS may block the disk image or the app from opening.
 
