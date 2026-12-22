@@ -1,10 +1,10 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.30/SpaceDesk-0.1.30-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.31/SpaceDesk-0.1.31-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Version 0.1.30 improves connection feedback, full-screen controls and video streaming over a local network.** Update both Macs for all fixes. To release the controls and show the toolbar, press Control-Shift-F. To leave full screen, press Control-Command-F. Macs running 0.1.15 or earlier need to be updated before they can connect. Arrange another way to access unattended Macs before updating.
+**Version 0.1.31 adds background update notifications, improves full-screen controls and adjusts video pacing on low-latency local networks.** Update both Macs for all fixes. To release the controls and show the toolbar, press Control-Shift-F. To leave full screen, press Control-Command-F. Macs running 0.1.15 or earlier need to be updated before they can connect. Arrange another way to access unattended Macs before updating.
 
 > Apple has not notarized this version. macOS may block the disk image or the app from opening.
 
