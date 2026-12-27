@@ -1,14 +1,16 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.43/SpaceDesk-0.1.43-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.44/SpaceDesk-0.1.44-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.43**
+**Space Desk 0.1.44**
 
-The macOS login window and the desktop now start the same receiver engine. Each session keeps its own credentials and permissions. This release changes how clicks and keystrokes are delivered at the login window and hides gesture controls there.
+You can now turn on **Remote access at login** while sharing your desktop. Space Desk uses the active video stream to confirm screen access. Owner authentication and administrator approval are still required.
 
-Update both Macs to see input status in advanced diagnostics. A check mark confirms that Space Desk sent an event to macOS. To check the result, click the password field, type one test character and delete it. Keep another way to reach the Mac until you have tested both actions after restarting.
+**Settings → Access** updates automatically. Hover over the exclamation mark beside a setting to see what it does.
+
+**Settings → Sound** now has separate switches for sharing system audio with the controller and playing it on this Mac at the same time. On macOS 14.2 or later, local playback during sharing is off by default. macOS 14.0 and 14.1 keep playing audio locally.
 
 After upgrading from 0.1.40 or earlier, sign in on the receiving Mac, open the new app in Applications, and re-enable **Remote access at login** in General settings.
 
