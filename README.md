@@ -1,10 +1,16 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.39/SpaceDesk-0.1.39-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.40/SpaceDesk-0.1.40-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.39 improves receiver recovery on a locked Mac.** In Recent Connections, hover over a status dot or connection icon to see the route. The Connect button highlights in both views.
+**Space Desk 0.1.40**
+
+Setup for **Remote access at login** now creates missing installation folders and reports which step failed. Turning it on goes straight to macOS identity verification and administrator approval.
+
+In Recent Connections, hover over the dot to see device status or the icon to see connection details. Each highlights independently in both the grid and the list.
+
+After updating, re-enable **Remote access at login** on any Mac where you use it. Keep another way to reach the Mac until you have tested access after logout.
 
 For an ordinary screen lock, leave the receiver enabled. To try connecting after logout, use the official service, allow keyboard and mouse control, set a fixed password, and enable **Remote access at login** in General settings on the receiving Mac. This optional feature requires administrator approval and macOS permissions. It is disabled by default. Enter your Mac password on the system login screen, then reconnect to the desktop. The FileVault preboot screen is unsupported.
 
