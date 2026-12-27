@@ -1,10 +1,10 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.37/SpaceDesk-0.1.37-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.38/SpaceDesk-0.1.38-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.37 lets you connect via relay from Recent Connections and view session diagnostics.** Video quality adapts as bandwidth changes. On the official service, sign in on the Mac you use to control another Mac. The Mac receiving the connection can stay signed out.
+**Space Desk 0.1.38 shows the likely connection type in Recent Connections.** Hover over the status icons to see whether your Mac expects to use a local network, a direct connection, or a relay. Both Macs adjust video quality and frame rate to match the network and their available processing power.
 
 Macs running 0.1.15 or earlier need to be updated before they can connect. Arrange another way to access unattended Macs before updating.
 
