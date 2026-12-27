@@ -1,10 +1,12 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.38/SpaceDesk-0.1.38-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.39/SpaceDesk-0.1.39-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.38 shows the likely connection type in Recent Connections.** Hover over the status icons to see whether your Mac expects to use a local network, a direct connection, or a relay. Both Macs adjust video quality and frame rate to match the network and their available processing power.
+**Space Desk 0.1.39 improves receiver recovery on a locked Mac.** In Recent Connections, hover over a status dot or connection icon to see the route. The Connect button highlights in both views.
+
+For an ordinary screen lock, leave the receiver enabled. To try connecting after logout, use the official service, allow keyboard and mouse control, set a fixed password, and enable **Remote access at login** in General settings on the receiving Mac. This optional feature requires administrator approval and macOS permissions. It is disabled by default. Enter your Mac password on the system login screen, then reconnect to the desktop. The FileVault preboot screen is unsupported.
 
 Macs running 0.1.15 or earlier need to be updated before they can connect. Arrange another way to access unattended Macs before updating.
 
