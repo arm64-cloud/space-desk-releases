@@ -1,14 +1,14 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.45/SpaceDesk-0.1.45-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.46/SpaceDesk-0.1.46-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.45**
+**Space Desk 0.1.46**
 
-This update changes how Space Desk delivers clicks and keystrokes at the macOS login window after a restart or logout. It keeps the current permissions and Mac login requirements.
+Space Desk checks screen recording and input permissions together before asking for owner approval. Opening Permissions or turning on Remote access at login no longer starts a test recording.
 
-When both Macs are on 0.1.45 or later, expand connection statistics to see the version running at the login window. The click and key indicators show which events Space Desk has sent to macOS.
+A slow permission check at login no longer blocks the updater from acquiring the installation lock. Refresh now requests current device status and shows progress. When you connect with a saved password, Space Desk checks availability before opening the remote window.
 
 After upgrading from 0.1.40 or earlier, sign in on the receiving Mac, open the new app in Applications, and re-enable **Remote access at login** in General settings.
 
