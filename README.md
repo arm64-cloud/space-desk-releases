@@ -1,20 +1,16 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.42/SpaceDesk-0.1.42-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.43/SpaceDesk-0.1.43-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.42**
+**Space Desk 0.1.43**
 
-Open **Settings → Access** to review permissions and services on this Mac. You can see which permissions are missing, open the relevant settings, or test direct screen access. The test captures one frame without saving or transmitting it.
+The macOS login window and the desktop now start the same receiver engine. Each session keeps its own credentials and permissions. This release changes how clicks and keystrokes are delivered at the login window and hides gesture controls there.
 
-When you enable **Remote access at login**, Space Desk checks screen capture and keyboard and mouse permissions before requesting administrator approval. The login window now waits for a screen frame and an input source before reporting that it is ready. macOS may still ask for confirmation.
-
-If you already enabled remote access in 0.1.41, open **Settings → Access** on the receiving Mac and click **Verify** next to **Direct Screen Access** before restarting.
+Update both Macs to see input status in advanced diagnostics. A check mark confirms that Space Desk sent an event to macOS. To check the result, click the password field, type one test character and delete it. Keep another way to reach the Mac until you have tested both actions after restarting.
 
 After upgrading from 0.1.40 or earlier, sign in on the receiving Mac, open the new app in Applications, and re-enable **Remote access at login** in General settings.
-
-Keep another way to reach the Mac until you have tested both clicking and typing at the login window after restarting.
 
 For an ordinary screen lock, leave the receiver enabled. To try connecting after logout, use the official service, allow keyboard and mouse control, set a fixed password, and enable **Remote access at login** in General settings on the receiving Mac. This optional feature requires administrator approval and macOS permissions. It is disabled by default. Enter your Mac password on the system login screen, then reconnect to the desktop. The FileVault preboot screen is unsupported.
 
