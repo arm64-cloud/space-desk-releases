@@ -1,12 +1,14 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.52/SpaceDesk-0.1.52-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.53/SpaceDesk-0.1.53-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.52**
+**Space Desk 0.1.53**
 
-Space Desk now retries local network verification when the first reply is lost. If verification times out, a signed local address can still establish the connection while other routes are being checked. Relay-only mode is unchanged.
+Space Desk now adjusts frame timing as screen activity changes. Full-screen playback recovers more quickly when the frame rate drops. On high-refresh virtual displays, a busy sender can skip older frames before encoding. This version also improves reconnection and handoff at the login window.
+
+The browser client and WebRTC transport have been removed. Use the native Mac app on both devices.
 
 After updating, open **Settings → General** on the receiving Mac. If **Sync Component…** appears next to **Remote access at login**, click it and approve the installation before restarting. You can leave the switch on.
 
