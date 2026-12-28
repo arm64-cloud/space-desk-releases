@@ -1,14 +1,12 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.48/SpaceDesk-0.1.48-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.49/SpaceDesk-0.1.49-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.48**
+**Space Desk 0.1.49**
 
-After the Mac owner signs in at the login window, Space Desk can reconnect to the desktop in the same window. Update both Macs to 0.1.48 and turn on automatic reconnection on the controlling Mac. Space Desk waits up to 30 seconds and uses the saved Space Desk password. If you have not saved it, enter the fixed Space Desk password when prompted.
-
-Space Desk now listens for release notifications. When automatic updates are enabled, it checks the signed update feed after receiving a newer build number. You can still check for updates manually.
+Space Desk now opens the matching System Settings pane directly for Screen Recording, Accessibility and Input Monitoring. Follow the drag guide to add Space Desk, or turn on its switch if it is already listed. Space Desk rechecks access automatically. macOS may still ask you to confirm the change or reopen the app.
 
 After updating, open **Settings → General** on the receiving Mac. If **Sync Component…** appears next to **Remote access at login**, click it and approve the installation before restarting. You can leave the switch on.
 
