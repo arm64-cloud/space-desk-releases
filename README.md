@@ -1,12 +1,12 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.50/SpaceDesk-0.1.50-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.51/SpaceDesk-0.1.51-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.50**
+**Space Desk 0.1.51**
 
-Choose a frame rate limit of 30, 60, 120, or 144 FPS in **Settings → Display**. The default is 144 FPS. To save a different limit for one device, open **More → Picture** during a session. Adaptive video bitrate can now reach a target of 500 Mbps when the connection, relay budget, and devices allow it.
+The floating toolbar is now narrower. During a remote session, open **View → Desktop Actions** or **View → More** in the menu bar on your Mac. Picture and sound settings, including frame rate limits, are in **View → More**. In narrow windows, you can also switch displays there.
 
 After updating, open **Settings → General** on the receiving Mac. If **Sync Component…** appears next to **Remote access at login**, click it and approve the installation before restarting. You can leave the switch on.
 
