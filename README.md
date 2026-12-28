@@ -1,12 +1,12 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.51/SpaceDesk-0.1.51-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.52/SpaceDesk-0.1.52-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.51**
+**Space Desk 0.1.52**
 
-The floating toolbar is now narrower. During a remote session, open **View → Desktop Actions** or **View → More** in the menu bar on your Mac. Picture and sound settings, including frame rate limits, are in **View → More**. In narrow windows, you can also switch displays there.
+Space Desk now retries local network verification when the first reply is lost. If verification times out, a signed local address can still establish the connection while other routes are being checked. Relay-only mode is unchanged.
 
 After updating, open **Settings → General** on the receiving Mac. If **Sync Component…** appears next to **Remote access at login**, click it and approve the installation before restarting. You can leave the switch on.
 
