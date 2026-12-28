@@ -1,16 +1,16 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.46/SpaceDesk-0.1.46-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.47/SpaceDesk-0.1.47-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.46**
+**Space Desk 0.1.47**
 
-Space Desk checks screen recording and input permissions together before asking for owner approval. Opening Permissions or turning on Remote access at login no longer starts a test recording.
+Space Desk now keeps the login window component in sync with the app in Applications even when macOS has not reported a console user. An active remote session still defers the update.
 
-A slow permission check at login no longer blocks the updater from acquiring the installation lock. Refresh now requests current device status and shows progress. When you connect with a saved password, Space Desk checks availability before opening the remote window.
+After updating, open **Settings → General** on the receiving Mac. If **Sync Component…** appears next to **Remote access at login**, click it and approve the installation before restarting. You can leave the switch on.
 
-After upgrading from 0.1.40 or earlier, sign in on the receiving Mac, open the new app in Applications, and re-enable **Remote access at login** in General settings.
+If you are upgrading from 0.1.40 or earlier, sign in on the receiving Mac, open the new app in Applications, and re-enable **Remote access at login** in General settings.
 
 For an ordinary screen lock, leave the receiver enabled. To try connecting after logout, use the official service, allow keyboard and mouse control, set a fixed password, and enable **Remote access at login** in General settings on the receiving Mac. This optional feature requires administrator approval and macOS permissions. It is disabled by default. Enter your Mac password on the system login screen, then reconnect to the desktop. The FileVault preboot screen is unsupported.
 
