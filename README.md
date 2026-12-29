@@ -1,14 +1,16 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.54/SpaceDesk-0.1.54-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.55/SpaceDesk-0.1.55-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.54**
+**Space Desk 0.1.55**
 
-On the Mac you connect from, open **Help → Connection Diagnostics…** to see the direct peer’s IP address and port, the local network interface and address, and whether the interface looks like a TUN tunnel. The panel labels routes inferred from the operating system and shows handshake times and round-trip estimates when available.
+In **Recent Connections**, open the device’s **…** menu, then choose **Connection type**. You can use the local network, try UDP or TCP hole punching, connect over IPv6 or direct QUIC, or select a relay transport. WSS relay is available with the official service.
 
-These details stay on this Mac. Space Desk excludes them from uploads and exported reports.
+Your choice applies to this session, including reconnects. If the selected transport is unavailable, Space Desk reports the failure. The regular **Connect** button still follows your network settings.
+
+Open **Help → Connection Diagnostics…** to see the peer address and the local network interface when available. Route details stay on this Mac and are excluded from uploads and exported reports.
 
 After updating, open **Settings → General** on the receiving Mac. If **Sync Component…** appears next to **Remote access at login**, click it and approve the installation before restarting. You can leave the switch on.
 
