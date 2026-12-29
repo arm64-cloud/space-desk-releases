@@ -1,14 +1,12 @@
 # Space Desk for Mac
 
-[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.56/SpaceDesk-0.1.56-macOS-arm64.dmg)
+[**Download Space Desk for Mac (.dmg)**](https://download.arm64.cloud/space-desk/macos/latest) · [GitHub mirror](https://github.com/arm64-cloud/space-desk-releases/releases/download/macos-0.1.57/SpaceDesk-0.1.57-macOS-arm64.dmg)
 
 Requires Apple silicon and macOS 14 or later.
 
-**Space Desk 0.1.56**
+**Space Desk 0.1.57**
 
-Space Desk now gets its official server settings from a signed configuration service. The first connection requires internet access. After that, the app can reuse verified settings when the configuration service is unavailable. Your custom servers stay separate.
-
-This version supports regional routing based on the receiving Mac. Update both Macs before using a service with multiple regions. Older clients can connect only through the server in their current preset.
+This release pairs with Space Desk Server 0.1.57. The server update improves regional node management when database transactions overlap. Update both Macs for regional routing.
 
 After updating, open **Settings → General** on the receiving Mac. If **Sync Component…** appears next to **Remote access at login**, click it and approve the installation before restarting. You can leave the switch on.
 
